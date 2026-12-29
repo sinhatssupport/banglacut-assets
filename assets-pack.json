@@ -1,0 +1,63 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-29T10:40:04.133Z",
+  "textStyles": [
+    {
+      "id": "ts-1798540742643",
+      "label": "নতুন বাংলা স্টাইল",
+      "sampleText": "এখানে বাংলা লেখা",
+      "fontFamily": "'Noto Sans Bengali', sans-serif",
+      "fontWeight": "bold",
+      "fontStyle": "normal",
+      "color": "#fde047",
+      "bgEnabled": true,
+      "bgColor": "#dc2626",
+      "strokeColor": "#000000",
+      "strokeWidth": 3
+    }
+  ],
+  "stickers": [
+    {
+      "id": "stk-1798540760138",
+      "label": "নতুন স্টিকার",
+      "kind": "image",
+      "content": "stk_1798540760130.png"
+    }
+  ],
+  "filters": [
+    {
+      "id": "flt-1798540777088",
+      "label": "Golden Glow",
+      "brightness": 0.08,
+      "contrast": 1.2,
+      "saturation": 1.35,
+      "previewBg": "from-cyan-500 to-purple-600"
+    }
+  ],
+  "animations": [
+    {
+      "id": "anim-fade",
+      "label": "Fade In",
+      "type": "fade-in",
+      "duration": 0.5
+    },
+    {
+      "id": "anim-pop",
+      "label": "Pop Zoom",
+      "type": "pop",
+      "duration": 0.4
+    },
+    {
+      "id": "anim-up",
+      "label": "Slide Up",
+      "type": "slide-up",
+      "duration": 0.5
+    },
+    {
+      "id": "anim-left",
+      "label": "Slide Left",
+      "type": "slide-left",
+      "duration": 0.5
+    }
+  ]
+}
