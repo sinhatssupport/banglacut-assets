@@ -1,39 +1,24 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-29T10:40:04.133Z",
-  "textStyles": [
-    {
-      "id": "ts-1798540742643",
-      "label": "নতুন বাংলা স্টাইল",
-      "sampleText": "এখানে বাংলা লেখা",
-      "fontFamily": "'Noto Sans Bengali', sans-serif",
-      "fontWeight": "bold",
-      "fontStyle": "normal",
-      "color": "#fde047",
-      "bgEnabled": true,
-      "bgColor": "#dc2626",
-      "strokeColor": "#000000",
-      "strokeWidth": 3
-    }
-  ],
+  "updatedAt": "2026-12-29T12:48:14.897Z",
+  "textStyles": [],
   "stickers": [
     {
-      "id": "stk-1798540760138",
-      "label": "নতুন স্টিকার",
-      "kind": "image",
-      "content": "stk_1798540760130.png"
-    }
-  ],
-  "filters": [
+      "id": "stk-1798548436324",
+      "label": "Live Neon Badge",
+      "kind": "canvas-code",
+      "content": "Live Neon Badge",
+      "customDrawCode": "// ctx, w, h, t ব্যবহার করে লাইভ ডিজাইন করুন\nconst pulse = 0.75 + 0.25 * Math.sin(t * 5);\nctx.fillStyle = '#0f172a';\nctx.strokeStyle = '#22d3ee';\nctx.lineWidth = Math.max(3, w * 0.03);\nctx.beginPath();\nctx.roundRect(6, 6, w - 12, h - 12, 16);\nctx.fill();\nctx.stroke();\n\nctx.fillStyle = `rgba(239, 68, 68, ${pulse})`;\nctx.beginPath();\nctx.arc(w * 0.22, h * 0.5, w * 0.08, 0, Math.PI * 2);\nctx.fill();\n\nctx.fillStyle = '#fde047';\nctx.font = 'bold ' + Math.round(h * 0.22) + 'px sans-serif';\nctx.textAlign = 'center';\nctx.textBaseline = 'middle';\nctx.fillText('LIVE', w * 0.58, h * 0.51);"
+    },
     {
-      "id": "flt-1798540777088",
-      "label": "Golden Glow",
-      "brightness": 0.08,
-      "contrast": 1.2,
-      "saturation": 1.35,
-      "previewBg": "from-cyan-500 to-purple-600"
+      "id": "stk-1798548448516",
+      "label": "Live Neon Badge",
+      "kind": "canvas-code",
+      "content": "Live Neon Badge",
+      "customDrawCode": "// ctx, w, h, t ব্যবহার করে লাইভ ডিজাইন করুন\nconst pulse = 0.75 + 0.25 * Math.sin(t * 5);\nctx.fillStyle = '#0f172a';\nctx.strokeStyle = '#22d3ee';\nctx.lineWidth = Math.max(3, w * 0.03);\nctx.beginPath();\nctx.roundRect(6, 6, w - 12, h - 12, 16);\nctx.fill();\nctx.stroke();\n\nctx.fillStyle = `rgba(239, 68, 68, ${pulse})`;\nctx.beginPath();\nctx.arc(w * 0.22, h * 0.5, w * 0.08, 0, Math.PI * 2);\nctx.fill();\n\nctx.fillStyle = '#fde047';\nctx.font = 'bold ' + Math.round(h * 0.22) + 'px sans-serif';\nctx.textAlign = 'center';\nctx.textBaseline = 'middle';\nctx.fillText('LIVE', w * 0.58, h * 0.51);"
     }
   ],
+  "filters": [],
   "animations": [
     {
       "id": "anim-fade",
@@ -58,6 +43,18 @@
       "label": "Slide Left",
       "type": "slide-left",
       "duration": 0.5
+    },
+    {
+      "id": "anim-right",
+      "label": "Slide Right",
+      "type": "slide-right",
+      "duration": 0.5
+    },
+    {
+      "id": "anim-bounce",
+      "label": "Bounce",
+      "type": "bounce",
+      "duration": 0.6
     }
   ]
 }
