@@ -1,6 +1,32 @@
 {
-  "version": 4,
-  "updatedAt": "2026-12-29T13:12:52.585Z",
+  "effects": [
+    {
+      "id": "fx-1798857128403",
+      "label": "Cyber Glow",
+      "badge": "⚡",
+      "desc": "কালারফুল গ্লো ইফেক্ট",
+      "kind": "canvas-fx",
+      "customDrawCode": "ctx.strokeStyle = 'rgba(186, 230, 253, 0.55)';\nctx.lineWidth = Math.max(1.5, w * 0.002);\nfor (let i = 0; i < 65; i++) {\n  const x = ((i * 73) % 100) / 100 * w;\n  const speed = 0.8 + (i % 5) * 0.25;\n  const y = (((t * speed + (i * 0.17)) % 1.1) - 0.05) * h;\n  ctx.beginPath();\n  ctx.moveTo(x, y);\n  ctx.lineTo(x - w * 0.01, y + h * 0.06);\n  ctx.stroke();\n}"
+    },
+    {
+      "id": "fx-1798857131659",
+      "label": "Snow Fall",
+      "badge": "❄️",
+      "desc": "তুষারপাত ইফেক্ট",
+      "kind": "canvas-fx",
+      "customDrawCode": "ctx.fillStyle = 'rgba(255, 255, 255, 0.85)';\nfor (let i = 0; i < 45; i++) {\n  const baseX = ((i * 59) % 100) / 100 * w;\n  const x = baseX + Math.sin(t * 2 + i) * (w * 0.02);\n  const y = (((t * (0.25 + (i % 4) * 0.08) + i * 0.19) % 1.05)) * h;\n  const r = Math.max(2, (2 + (i % 4)) * (w / 640));\n  ctx.beginPath();\n  ctx.arc(x, y, r, 0, Math.PI * 2);\n  ctx.fill();\n}"
+    },
+    {
+      "id": "fx-1798857134705",
+      "label": "Neon Glow Frame",
+      "badge": "🌈",
+      "desc": "রঙিন নিয়ন বর্ডার",
+      "kind": "canvas-fx",
+      "customDrawCode": "const hue = (t * 120) % 360;\nctx.save();\nctx.strokeStyle = `hsl(${hue}, 95%, 60%)`;\nctx.shadowColor = `hsl(${hue}, 95%, 55%)`;\nctx.shadowBlur = Math.max(8, w * 0.02);\nctx.lineWidth = Math.max(4, w * 0.012);\nctx.strokeRect(w * 0.015, h * 0.02, w * 0.97, h * 0.96);\nctx.restore();"
+    }
+  ],
+  "version": 5,
+  "updatedAt": "2027-01-02T02:32:41.544Z",
   "textStyles": [],
   "stickers": [],
   "filters": [],
